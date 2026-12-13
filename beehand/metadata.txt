@@ -1,0 +1,14 @@
+[general]
+name=beeHand
+qgisMinimumVersion=3.40
+qgisMaximumVersion=3.99
+description=Freehand drawing on the map: points, lines, areas, brush, eraser, notes as labels, SVG export and tables
+version=0.1.1
+author=beeHand
+email=
+about=Creates the beeHand layer group (points, lines, areas) and lets you draw freehand with colored pencils, a brush and an eraser. Width, color (24 colors) and transparency can be changed for each geometry. Optional notes as labels, SVG export of a lasso-selected area, and tables with geometry selection. Everything is saved in the "beeHand" folder.
+tracker=
+repository=
+tags=drawing,freehand,sketch,svg,annotations
+category=Plugins
+experimental=True
