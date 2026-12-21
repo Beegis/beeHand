@@ -9,7 +9,7 @@ beeHand creates a layer group (points, lines, areas) for freehand drawing on the
 - Windows, macOS or Linux; a tablet PC with GPS is recommended in the field
 
 ## Installation
-1. Download `beeHand-0.1.1.zip` from the [Releases](https://github.com/Beegis/beeHand/releases) page (or from [beegis.it](https://beegis.it)).
+1. Download `beeHand-0.1.2.zip` from the [Releases](https://github.com/Beegis/beeHand/releases) page (or from [beegis.it](https://beegis.it)).
 2. In QGIS: *Plugins > Manage and Install Plugins > Install from ZIP*, choose the file and press *Install Plugin*.
 3. Save the QGIS project (.qgz) before using the plugin: the data are written in folders next to the project file.
 
