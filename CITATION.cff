@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "beeHand: Freehand drawing on the map in QGIS (BeeGis QGIS plugin)"
+type: software
+authors:
+  - family-names: "De Donatis"
+    given-names: "Mauro"
+    affiliation: "Department of Pure and Applied Sciences (DiSPeA), University of Urbino Carlo Bo, Italy"
+version: "0.1.1"
+license: GPL-3.0-or-later
+repository-code: "https://github.com/Beegis/beeHand"
+url: "https://beegis.it"
+abstract: "beeHand creates a layer group (points, lines, areas) for freehand drawing on the map with coloured pencils, a brush and an eraser. Width, colour (24 colours) and transparency can be set for each geometry; notes can be shown as labels; a lasso-selected area can be exported as SVG; tables allow geometry selection."
+keywords:
+  - "geology"
+  - "freehand drawing"
+  - "sketch"
+  - "interpretation"
+  - "SVG"
+  - "field mapping"
+  - "QGIS plugin"
