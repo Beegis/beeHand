@@ -1,5 +1,7 @@
 # beeHand
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25481041.svg)](https://doi.org/10.5281/zenodo.25481041)
+
 **Freehand drawing on the map in QGIS** – part of [BeeGis](https://beegis.it), a free suite of QGIS plugins for geological field mapping.
 
 beeHand creates a layer group (points, lines, areas) for freehand drawing on the map with coloured pencils, a brush and an eraser. Width, colour (24 colours) and transparency can be set for each geometry; notes can be shown as labels; a lasso-selected area can be exported as SVG; tables allow geometry selection.
@@ -19,7 +21,11 @@ More details are in [`beehand/README.md`](beehand/README.md) where available.
 [beeRock](https://github.com/Beegis/beeRock) · [beeDip](https://github.com/Beegis/beeDip) · [beePic](https://github.com/Beegis/beePic) · [beeBook](https://github.com/Beegis/beeBook) · [beeHand](https://github.com/Beegis/beeHand)
 
 ## How to cite
-If you use beeHand in your work, please cite the software archive on Zenodo (see the DOI badge, added with the first release) and the BeeGis article (in preparation). Citation details are in [`CITATION.cff`](CITATION.cff); on GitHub use *Cite this repository*.
+If you use beeHand in your work, please cite the software archive on Zenodo and the BeeGis article (in preparation):
+
+> De Donatis, M. (2026). *beeHand* (version 0.1.2) [QGIS plugin]. Zenodo. https://doi.org/10.5281/zenodo.25481042
+
+The DOI https://doi.org/10.5281/zenodo.25481041 always points to the latest version. Citation details are in [`CITATION.cff`](CITATION.cff); on GitHub use *Cite this repository*.
 
 ## Bug reports and ideas
 Please open an [issue](https://github.com/Beegis/beeHand/issues) or write to info@beegis.it.
